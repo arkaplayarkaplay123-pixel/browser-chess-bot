@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+stockfish/
+bot_error.log
